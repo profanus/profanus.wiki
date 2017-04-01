@@ -1,5 +1,3 @@
-# Welcome to Profanus
-
 So you've decided to join our amazing guild! Here's some next steps to take to
 get you settled.
 
